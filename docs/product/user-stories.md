@@ -1,9 +1,9 @@
 | Name | Alyssa | John | Greg | Noah |  Ivy  |
 |------|--------|------|------|------|-------|
-|gender| Female | Male | Male | Male | Female|
+|Gender|Female | Male | Male | Male | Female|
 | Age  | 30     | 42   | 28   |  50  |  44   |
-| loca | NY     | NC   | Cali | Texas|  MD   | 
-| job  | IT     | Sof  | CYB  |  CYB |  Sof  | 
+| location|NY  | NC   | Cali | Texas|  MD   | 
+| job  | IT     | Software| CyberSecurity | CyberSecurity| Software 
 
 # Why People Visit
 
@@ -13,16 +13,16 @@ People visit my website because they are looking to learn more about my backgrou
 
 ### Specific Goals 
 
-When theyt come here they would be looking for deeper information and background into what I do. They would be somewhat familiar but still not knowing much about me because they would only know what they read on my resume/linkedin. Things should be time senstivve but it should be easy to piece together a timeline of my past work to now and they should have a easy way to grab my contact information. 
+When they come here they would be looking for deeper information and background into what I do. They would be somewhat familiar but still not knowing much about me because they would only know what they read on my resume/linkedin. Things should be time senstivve but it should be easy to piece together a timeline of my past work to now and they should have a easy way to grab my contact information. 
 
 
 # What are your vistiors trying to achieve 
 
-1. Alyssa Just read my resume and is looking for more details on what ive done and how it actually connects to the job they are considering me for
-2. John Saw my linked in and wanted to get to know more about me but hasnt neccearily learned anything more about me
-3. Greg Got a resume I submitted and saw the resume link and decided to skip the resume and look at the website expecting hed learn more from it than just the resume 
+1. Alyssa Just read my resume and is looking for more details on what ive done and how it actually connects to the job they are considering me for, and how it connects to the information on my resume 
+2. John Saw my linked in and wanted to get to know more about me but hasnt neccearily learned anything more about me, he wishes to learn more about the projects i've work on as well as see what my thought process is like 
+3. Greg Got a resume I submitted and saw the resume link and decided to skip the resume and look at the website expecting hed learn more from it than just the resume , so he needs the website easy to navigate and scan and gain as much information as possible in the same time it would take to read a resume 
 4. Noah Saw that I had a website and wanted to see if i did my due diligance in securing the code and website from attacks
-5. Wanted to look and see what type of things I actually program and deploy to the publicz
+5. Ivy wanted to look and see what type of things I actually program and deploy to the public so we need a place for her to be able to easily see what projects I have release that are live. 
 
 # What information your visitors need 
 
