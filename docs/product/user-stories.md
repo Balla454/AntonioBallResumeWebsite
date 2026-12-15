@@ -29,9 +29,17 @@ When they come here they would be looking for deeper information and background 
 ### Key Points 
 
 1. Career Overview
+    1. Job History
+    2. Confrences spoken at
+    3. Compeitions ive competed in
 2. Projects Ive worked on 
+    1. Software Projects done without AI
+    2. Software Projects done with AI 
+    3. Hardware Projects 
 3. What tech Stacks Ive used
-4. A peek into my decision makining process
-5. Links to projects deployed to the public
+    1. Primary Tech Stacks
+    2. Secondary Tech Stacks
+    3. Tech Ive dabbled in 
+4. Links to projects deployed to the public
 
  
